@@ -26,4 +26,37 @@ Returns Linux distribution's version.
 eg: ```"16.04"```  
 ### sys.arch
 Returns device's architecture.  
-eg: ```"x86_64"```
+eg: ```"x86_64"```  
+### sys.bit
+Returns OS bit.  
+eg: ```"64bit"```  
+### sys.kernel
+Retuens kernel version.  
+eg: ```"3.10.0-514.10.2.el7.x86_64"```   
+### sys.hostname
+Returns hostname.  
+eg: ```"CYRO4S-MYVPS"```  
+### dev.virt
+Returns vituralization technology of VPSes. Empty string stands for BARE-METAL.  
+eg: ```"kvm"```  
+### dev.cpu
+Returns CPU's name.
+eg: ```"Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz"```  
+### dev.cores
+Returns cores of CPU.  
+eg: ```"4"```
+### dev.freq
+Returns frequency of CPU.  
+eg: ```"2494.224"```  
+### dev.ram
+Returns size of RAM.  
+eg: ```"992"```
+### dev.swap
+Returns size of Linux swap.  
+eg: ```"2048"```
+### net.ip
+Returns public IPv4 address.   
+eg: ```"123.123.123.123"```  
+### net.ipv6
+Returns public IPv6 address.  
+eg: ```"fe12::1234::ff::fe12::1234"```
