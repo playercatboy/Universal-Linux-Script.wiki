@@ -40,7 +40,7 @@ eg: ```"CYRO4S-MYVPS"```
 Returns vituralization technology of VPSes. Empty string stands for BARE-METAL.  
 eg: ```"kvm"```  
 ### dev.cpu
-Returns CPU's name.
+Returns CPU's name.  
 eg: ```"Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz"```  
 ### dev.cores
 Returns cores of CPU.  
