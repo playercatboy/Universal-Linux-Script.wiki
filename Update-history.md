@@ -1,6 +1,6 @@
 ## v3: 3/31/2017  
-Add "sys.root" variable support.  
-You can now easily using this variable to check if script is run as root.
+Add "**sys.root**" variable support.  
+You can now easily using this variable to check if the script is run as root.
   
 ## v2: 3/31/2017  
 Remove "pkg.purge" statement support.  
