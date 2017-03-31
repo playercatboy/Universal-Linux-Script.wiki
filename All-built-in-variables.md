@@ -14,8 +14,9 @@ Equals ```apt-get -y upgrade``` or ```yum -y upgrade```
 Uninstall a software.  
 Equals ```apt-get -y remove``` or ```yum -y remove```  
 ### pkg.purge
+**Only for Debian or Debian-based OS**  
 Uninstall a software & remove configuration files.  
-Equals ```apt-get -y purge``` or ```yum -y purge```  
+Equals ```apt-get -y purge```
   
 # Variables
 ### sys.os
