@@ -37,6 +37,9 @@ eg: ```"3.10.0-514.10.2.el7.x86_64"```
 ### sys.hostname
 Returns hostname.  
 eg: ```"CYRO4S-MYVPS"```  
+### sys.root (Added from v3)  
+Returns if the script is run as Root.  
+eg: ```"true"```
 ### dev.virt
 Returns vituralization technology of VPSes. Empty string stands for BARE-METAL.  
 eg: ```"kvm"```  
