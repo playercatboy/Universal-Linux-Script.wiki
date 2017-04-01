@@ -1,4 +1,4 @@
-This page shows all built-in variables.  
+This page shows all built-in statements & variables.  
 
 # Statements  
 ### pkg.update (Redefined from v4)
