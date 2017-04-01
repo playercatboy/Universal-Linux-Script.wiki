@@ -2,6 +2,8 @@
 * You can now use ```sys.osbase``` to determine which os is your Linux distribution based on.  
 eg: Debian/Ubuntu/Elementary/Kali/Raspbian returns ```"debian"```  
 RedHat/CentOS/Fedora returns ```"redhat"```  
+* You can now use ```net.localip``` to get your local IPv4 address.  
+* You can now use ```net.mac``` to get your MAC address.    
 * Check for Internet connection before doing update.  
 * ULS will return what the converted shell script returns.  
   
