@@ -1,9 +1,9 @@
 This page shows all built-in variables.  
 
 # Statements  
-### pkg.update 
-Update app source.  
-Equals ```apt-get update``` or ```yum update```  
+### pkg.update (Redefined from v4)
+Update a software package to the latest version.  
+Equals ```apt-get -y upgrade``` or ```yum -y upgrade```  
 ### pkg.install
 Install softwares from source.  
 Equals ```apt-get -y install``` or ```yum -y install```  
