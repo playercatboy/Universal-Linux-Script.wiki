@@ -1,7 +1,8 @@
 ## v5: 4/1/2017  
-You can now use ```sys.osbase``` to determine which os is your Linux distribution based on.  
+* You can now use ```sys.osbase``` to determine which os is your Linux distribution based on.  
 eg: Debian/Ubuntu/Elementary/Kali/Raspbian returns ```"debian"```  
 RedHat/CentOS/Fedora returns ```"redhat"```  
+* Check for Internet connection before doing update.  
   
 ## v4: 4/1/2017  
 You can now update ULS to the latest version by using ```uls --update``` command.
