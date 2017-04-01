@@ -3,6 +3,7 @@
 eg: Debian/Ubuntu/Elementary/Kali/Raspbian returns ```"debian"```  
 RedHat/CentOS/Fedora returns ```"redhat"```  
 * Check for Internet connection before doing update.  
+* ULS will return what the converted shell script returns.  
   
 ## v4: 4/1/2017  
 You can now update ULS to the latest version by using ```uls --update``` command.
