@@ -1,20 +1,20 @@
-# Setup
-## Auto-install script  
-Simply execute this in terminal:  
+# 安装
+## 一键自动安装脚本  
+在终端中执行:  
 ```
 wget https://raw.githubusercontent.com/CYRO4S/Universal-Linux-Script/master/uls_install.sh && bash uls_install.sh
 ```
 
-## Manually install  
-ULS born to be easy. If you want to install ULS manually, please view "uls_install.sh"  
+## 手动安装  
+ULS 生来简单。 若您想手动安装ULS，请查看代码中的 "uls_install.sh"  
   
-# Run ULS script
-Simply use this:
+# 运行ULS脚本
+使用这条命令:
 ```
-uls [Path-to-ULS-script]
+uls [ULS脚本路径]
 ```  
-For example, ```uls test.uls```  
+例如, ```uls test.uls```  
   
-If a USL script is beginning with ```#!/usr/bin/usl```,and it's executable:  
-Simply use ```./[USL-filename]``` to run.  
-For example, ```./test.uls```
+若ULS脚本以 ```#!/usr/bin/usl``` 开头，且有可执行权限:  
+使用 ```./[USL脚本文件名]``` 来运行。  
+例如： ```./test.uls```
