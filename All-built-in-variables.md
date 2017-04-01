@@ -22,6 +22,10 @@ Equals ```apt-get -y purge```
 ### sys.os
 Returns Linux distribution's name.  
 eg: ```"ubuntu"```  
+### sys.osbase (Added from v5)  
+Return Linux distribution's base distribution name.  
+eg: Debian/Ubuntu/Elementary/Kali/Raspbian returns ```debian```  
+    RedHat/CentOS/Fedora returns ```redhat```  
 ### sys.version
 Returns Linux distribution's version.  
 eg: ```"16.04"```  
