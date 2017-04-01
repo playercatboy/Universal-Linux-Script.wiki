@@ -67,4 +67,10 @@ Returns public IPv4 address.
 eg: ```"123.123.123.123"```  
 ### net.ipv6
 Returns public IPv6 address.  
-eg: ```"fe12::1234::ff::fe12::1234"```
+eg: ```"fe12::1234::ff::fe12::1234"```  
+### net.localip
+Returns local IPv4 address.   
+eg: ```"192.168.1.101"```  
+### net.mac
+Returns MAC address.   
+eg: ```"38:a4:ed:11:e6:22"```  
