@@ -1,3 +1,7 @@
+## v4: 4/1/2017  
+You can now update ULS to the latest version by using ```uls --update``` command.
+```pkg.update``` statement is now redefined.  
+  
 ## v3: 3/31/2017  
 Add "**sys.root**" variable support.  
 You can now easily using this variable to check if the script is run as root.
