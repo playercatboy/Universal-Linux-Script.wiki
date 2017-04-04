@@ -1,4 +1,4 @@
-## v5: 4/1/2017  
+## v5 - Milestone: 4/4/2017  
 * You can now use ```sys.osbase``` to determine which os is your Linux distribution based on.  
 eg: Debian/Ubuntu/Elementary/Kali/Raspbian returns ```"debian"```  
 RedHat/CentOS/Fedora returns ```"redhat"```  
@@ -6,6 +6,8 @@ RedHat/CentOS/Fedora returns ```"redhat"```
 * You can now use ```net.mac``` to get your MAC address.    
 * Check for Internet connection before doing update.  
 * ULS will return what the converted shell script returns.  
+* ULS will now support non-root ULS scripts executing.  
+```uls --getinfo``` & ```uls --update``` still need root. You may run them with "sudo"  
   
 ## v4: 4/1/2017  
 You can now update ULS to the latest version by using ```uls --update``` command.
