@@ -6,7 +6,7 @@ RedHat/CentOS/Fedora returns ```"redhat"```
 * You can now use ```net.mac``` to get your MAC address.    
 * Check for Internet connection before doing update.  
 * ULS will return what the converted shell script returns.  
-* ULS will now support non-root ULS scripts executing.  
+* ULS now supports ULS scripts executing in non-root environment.  
 ```uls --getinfo``` & ```uls --update``` still need root. You may run them with "sudo"  
   
 ## v4: 4/1/2017  
