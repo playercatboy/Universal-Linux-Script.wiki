@@ -4,10 +4,12 @@ eg: Debian/Ubuntu/Elementary/Kali/Raspbian returns ```"debian"```
 RedHat/CentOS/Fedora returns ```"redhat"```  
 * You can now use ```net.localip``` to get your local IPv4 address.  
 * You can now use ```net.mac``` to get your MAC address.    
-* Check for Internet connection before doing update.  
+* Check for Internet connection before doing the update.  
 * ULS will return what the converted shell script returns.  
 * ULS now supports ULS scripts executing in non-root environment.  
 ```uls --getinfo``` & ```uls --update``` still need root. You may run them with "sudo"  
+* Fixed a bug ULS may remove itself if an error occurred when updating.  
+* Now using Python's "tempfile" module instead of creating temporary file in "/tmp/"  
   
 ## v4: 4/1/2017  
 You can now update ULS to the latest version by using ```uls --update``` command.
