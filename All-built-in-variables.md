@@ -29,7 +29,7 @@ eg: Debian/Ubuntu/Elementary/Kali/Raspbian returns ```"debian"```
 ### sys.version
 Returns Linux distribution's version.  
 eg: ```"7.2.1511"```
-### sys.ver  
+### sys.ver (Added from v5)  
 Returns simplified Linux distribution's version.
 eg: Debian: ```"8"```, CentOS: ```"7"```, Ubuntu: ```"16"```    
 ### sys.arch
