@@ -28,7 +28,10 @@ eg: Debian/Ubuntu/Elementary/Kali/Raspbian returns ```"debian"```
     RedHat/CentOS/Fedora returns ```"redhat"```  
 ### sys.version
 Returns Linux distribution's version.  
-eg: ```"16.04"```  
+eg: ```"7.2.1511"```
+### sys.ver  
+Returns simplified Linux distribution's version.
+eg: Debian: ```"8"```, CentOS: ```"7"```, Ubuntu: ```"16"```    
 ### sys.arch
 Returns device's architecture.  
 eg: ```"x86_64"```  
