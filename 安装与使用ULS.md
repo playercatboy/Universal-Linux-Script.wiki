@@ -2,7 +2,7 @@
 ## 一键自动安装脚本  
 在终端中执行:  
 ```
-wget https://raw.githubusercontent.com/CYRO4S/Universal-Linux-Script/master/uls_install.sh && bash uls_install.sh
+wget --no-check-certificate https://raw.githubusercontent.com/CYRO4S/Universal-Linux-Script/master/uls_install.sh && bash uls_install.sh
 ```
 
 ## 手动安装  
