@@ -2,7 +2,7 @@
 ## Auto-install script  
 Simply execute this in terminal:  
 ```
-wget https://raw.githubusercontent.com/CYRO4S/Universal-Linux-Script/master/uls_install.sh && bash uls_install.sh
+wget --no-check-certificate https://raw.githubusercontent.com/CYRO4S/Universal-Linux-Script/master/uls_install.sh && bash uls_install.sh
 ```
 
 ## Manually install  
