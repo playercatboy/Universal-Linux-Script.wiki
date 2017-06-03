@@ -1,3 +1,11 @@
+## v7: 6/3/2017  
+* Command parameters now can be correctly passed to the generated script file.
+* Short OS version of Ubuntu can be correctly fetched.
+
+## v6: 5/19/2017  
+* You can now use ```uls --echo``` to print the value of specified ULS keyword.
+
+
 ## v5 - Milestone: 4/4/2017  
 * You can now use ```sys.osbase``` to determine which os is your Linux distribution based on.  
 eg: Debian/Ubuntu/Elementary/Kali/Raspbian returns ```"debian"```  
